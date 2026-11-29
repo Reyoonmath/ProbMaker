@@ -1,0 +1,20 @@
+{
+  "courses": [
+    {
+      "name": "공통수학1",
+      "solve_course_order": 1,
+      "topics": [
+        {"id": "demo-quadratic", "reference_order": 1, "topic": "이차방정식"},
+        {"id": "demo-root-location", "reference_order": 2, "topic": "이차방정식의 실근의 위치"}
+      ]
+    },
+    {
+      "name": "공통수학2",
+      "solve_course_order": 2,
+      "topics": [
+        {"id": "demo-function", "reference_order": 1, "topic": "함수"},
+        {"id": "demo-composition", "reference_order": 2, "topic": "합성함수와 역함수"}
+      ]
+    }
+  ]
+}
